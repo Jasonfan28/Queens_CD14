@@ -1,0 +1,8 @@
+#project data
+data/
+
+#virtual environments (made by uv)
+.venv/
+venv/
+env/
+
