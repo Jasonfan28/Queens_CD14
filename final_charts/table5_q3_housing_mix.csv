@@ -1,0 +1,6 @@
+Housing type,In zone 2011 (units),In zone 2013 (units),In zone 2026 (units),Outside 2011 (units),Outside 2013 (units),Outside 2026 (units),In zone 2011 (%),In zone 2013 (%),In zone 2026 (%),Outside 2011 (%),Outside 2013 (%),Outside 2026 (%),In zone change 2013-26 (units),Outside change 2013-26 (units)
+1-2 family,15290,15339,15989,3474,3602,3665,37.8,39.8,39.9,47.6,48.3,36.9,650,63
+Multi-family walk-up,4419,4461,4324,1274,1271,1262,10.9,11.6,10.8,17.5,17.0,12.7,-137,-9
+Multi-family elevator,19237,17729,16844,2294,2327,2615,47.6,46.0,42.0,31.5,31.2,26.3,-885,288
+Mixed residential/commercial,1362,868,2664,237,251,2385,3.4,2.3,6.6,3.3,3.4,24.0,1796,2134
+Units on non-residential lots,126,141,277,13,9,13,0.3,0.4,0.7,0.2,0.1,0.1,136,4

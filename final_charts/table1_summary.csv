@@ -1,0 +1,11 @@
+Measure,2011,2013,2026,Change 2011-13,Change 2013-26,Change 2011-26
+"Parcels, all CD14",14711,14822,14990,111,168,279
+Parcels in the inundation zone,11691,11735,11917,44,182,226
+Parcels outside the zone,3020,3087,3073,67,-14,53
+"Residential units, all CD14",47726,45998,50038,-1728,4040,2312
+Residential units in the zone,40434,38538,40098,-1896,1560,-336
+Residential units outside the zone,7292,7460,9940,168,2480,2648
+Flood loss: zone lots with fewer units than 2011 (as recorded),0,54,216,54,162,216
+Flood loss: units lost on those lots (as recorded),0,2063,3533,2063,1470,3533
+Flood loss: zone lots with fewer units than 2011 (record-only changes set aside),0,36,174,36,138,174
+Flood loss: units lost on those lots (record-only changes set aside),0,111,292,111,181,292

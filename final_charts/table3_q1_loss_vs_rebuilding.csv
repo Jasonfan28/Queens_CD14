@@ -1,0 +1,11 @@
+Measure,Source,Units,Low (95%),High (95%)
+Homes lost,"PLUTO, as recorded (zone, 2011-13)",1896,,
+Homes lost,"PLUTO, lots where buildings changed (zone, 2011-13)",111,,
+Homes lost,"Housing Database, completed demolitions filed Oct 2012 - Dec 2014 (zone)",199,,
+Homes lost,"DOB, permitted home demolitions Oct 2012 - Dec 2014 (zone)",221,,
+Homes lost,"Aerial imagery, Breezy Point co-op only (gone by spring 2014)",298,189,406
+Homes lost,"Best estimate, all CD14: DOB off Breezy Point + imagery on Breezy Point",416,307,524
+Homes added,"PLUTO, as recorded (zone, 2013-26)",1560,,
+Homes added,"PLUTO, buildings changed (zone, 2013-26)",2836,,
+Homes added,"Housing Database, net completed units (zone, 2013-26)",2852,,
+Homes added,"Of the units lost on lots where buildings changed, came back on the same lot by 2026",31,,

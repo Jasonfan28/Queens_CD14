@@ -1828,6 +1828,7 @@ dependencies = [
     { name = "pyproj" },
     { name = "pystac-client" },
     { name = "rasterio" },
+    { name = "scikit-learn" },
     { name = "torch" },
     { name = "torchvision" },
 ]
@@ -1849,6 +1850,7 @@ requires-dist = [
     { name = "pyproj", specifier = ">=3.8.0" },
     { name = "pystac-client", specifier = ">=0.9.1" },
     { name = "rasterio", specifier = ">=1.5.2" },
+    { name = "scikit-learn", specifier = ">=1.7.2" },
     { name = "torch", specifier = ">=2.15.0" },
     { name = "torchvision", specifier = ">=0.29.2" },
 ]
