@@ -6,3 +6,5 @@ data/
 venv/
 env/
 
+#qgis maps and pdf
+maps/

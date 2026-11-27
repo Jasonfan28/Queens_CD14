@@ -10,8 +10,13 @@ dependencies = [
     "geopandas>=1.2.0",
     "mapclassify>=2.11.0",
     "matplotlib>=3.11.2",
+    "planetary-computer>=1.0.0",
     "pyarrow>=26.0.1",
     "pyproj>=3.8.0",
+    "pystac-client>=0.9.1",
+    "rasterio>=1.5.2",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
 ]
 
 [dependency-groups]
